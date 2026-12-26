@@ -1,4 +1,4 @@
-# Dimension Gates
+![Dimension Gates](docs/cover.svg)
 
 **Minecraft Java 1.21.1 · NeoForge 21.1.268 · v1.0.0**
 
