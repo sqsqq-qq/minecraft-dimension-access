@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="dimgates"
+version="1.0.0"
+displayName="Dimension Gates"
+description="Server-side player access controls for the Nether and End."
+[[dependencies.dimgates]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="SERVER"

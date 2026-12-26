@@ -1,0 +1,15 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+group='ru.gates'
+layout.buildDirectory.set(file('build'))
+version='1.0.0'
+base { archivesName='dimgates' }
+java.toolchain.languageVersion=JavaLanguageVersion.of(21)
+neoForge {
+    version='21.1.268'
+    mods { dimgates { sourceSet(sourceSets.main) } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8' }
+
